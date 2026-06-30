@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hogwarts Legados — Embarque em uma jornada épica pelo universo mágico de Hogwarts. Descubra casas, feitiços, criaturas e lore oficial do mundo bruxo." />
+  <meta name="keywords" content="Hogwarts, Harry Potter, RPG, casas mágicas, feitiços, Grifinória, Sonserina, Lufa-Lufa, Corvinal, mundo bruxo" />
+  <meta property="og:title" content="Hogwarts Legados" />
+  <meta property="og:description" content="Embarque em uma jornada épica pelo universo mágico de Hogwarts." />
+  <meta property="og:type" content="website" />
+  <title>Hogwarts Legados — O Mundo Mágico Desperta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" id="main-nav" aria-label="Navegação principal">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Hogwarts Legados - Home">
+        <span class="nav__logo-crest" aria-hidden="true">⚡</span>
+        <span class="nav__logo-text">Hogwarts<em>Legados</em></span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-menu" role="list">
+        <li><a href="#casas" class="nav__link">Casas</a></li>
+        <li><a href="#feiticos" class="nav__link">Feitiços</a></li>
+        <li><a href="#criaturas" class="nav__link">Criaturas</a></li>
+        <li><a href="#personagens" class="nav__link">Personagens</a></li>
+        <li><a href="#mapa" class="nav__link">Mapa</a></li>
+        <li><a href="#jornada" class="nav__link nav__link--cta">Iniciar Jornada</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home" aria-label="Seção principal">
+    <div class="hero__canvas" id="hero-canvas" aria-hidden="true"></div>
+    <div class="hero__particles" id="particles" aria-hidden="true"></div>
+    <div class="hero__fog" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal-fade">
+        <span class="hero__eyebrow-line"></span>
+        Anno Domini MXCII · Fundada por Quatro Grandes Bruxos
+        <span class="hero__eyebrow-line"></span>
+      </div>
+      <h1 class="hero__title reveal-up">
+        <span class="hero__title-small">Bem-vindo a</span>
+        <span class="hero__title-main">Hogwarts</span>
+        <span class="hero__title-sub">Legados</span>
+      </h1>
+      <p class="hero__desc reveal-up" style="--delay: 0.2s">
+        O castelo guarda segredos que atravessam séculos. Escolha seu caminho,<br class="desktop-only"/>
+        domine a magia e deixe sua marca na história do mundo bruxo.
+      </p>
+      <div class="hero__actions reveal-up" style="--delay: 0.4s">
+        <a href="#casas" class="btn btn--primary" id="cta-enter">
+          <span class="btn__text">Entrar no Castelo</span>
+          <span class="btn__glow" aria-hidden="true"></span>
+        </a>
+        <a href="#feiticos" class="btn btn--ghost">Explorar Feitiços</a>
+      </div>
+      <div class="hero__stats reveal-up" style="--delay: 0.6s" aria-label="Estatísticas do mundo">
+        <div class="hero__stat">
+          <strong>4</strong>
+          <span>Casas</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <strong>200+</strong>
+          <span>Feitiços</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <strong>∞</strong>
+          <span>Magia</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-label="Rolar para baixo">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== INTRO QUOTE ========== -->
+  <section class="quote-section" aria-label="Citação">
+    <div class="quote-section__inner">
+      <blockquote class="quote reveal-fade">
+        <p>"Não é nossa habilidade que nos define — mas nossas escolhas."</p>
+        <footer>— Albus Dumbledore</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ========== CASAS ========== -->
+  <section class="casas" id="casas" aria-label="As quatro casas de Hogwarts">
+    <div class="section-header reveal-up">
+      <span class="section-tag">As Quatro Casas</span>
+      <h2 class="section-title">Onde você pertence?</h2>
+      <p class="section-desc">Cada casa carrega uma herança milenar, forjada pelos quatro fundadores de Hogwarts. Sua escolha define quem você será.</p>
+    </div>
+
+    <div class="casas__grid">
+
+      <!-- Grifinória -->
+      <article class="casa-card casa-card--gryffindor reveal-left" id="gryffindor" aria-label="Casa Grifinória">
+        <div class="casa-card__bg" aria-hidden="true"></div>
+        <div class="casa-card__emblem" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M50 10 C50 10 20 25 20 50 C20 70 35 85 50 90 C65 85 80 70 80 50 C80 25 50 10 50 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <text x="50" y="58" text-anchor="middle" font-size="32" fill="currentColor">🦁</text>
+          </svg>
+        </div>
+        <div class="casa-card__content">
+          <div class="casa-card__header">
+            <span class="casa-card__element">Fogo · Leão</span>
+            <h3 class="casa-card__name">Grifinória</h3>
+            <p class="casa-card__founder">Fundada por Godric Gryffindor</p>
+          </div>
+          <div class="casa-card__traits">
+            <span class="trait">Coragem</span>
+            <span class="trait">Bravura</span>
+            <span class="trait">Lealdade</span>
+            <span class="trait">Determinação</span>
+          </div>
+          <p class="casa-card__desc">
+            Grifinória acolhe os corajosos de coração. Seus membros enfrentam o perigo de frente, guiados por um senso inabalável de justiça. O leão dourado orgulha-se de seus campeões.
+          </p>
+          <div class="casa-card__details">
+            <div class="casa-card__detail">
+              <span class="detail-label">Cores</span>
+              <span class="detail-value">Escarlate & Dourado</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Fantasma</span>
+              <span class="detail-value">Nick Quase Sem Cabeça</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Ícones</span>
+              <span class="detail-value">Harry Potter · Hermione Granger · Rony Weasley</span>
+            </div>
+          </div>
+          <div class="casa-card__colors" aria-label="Cores da casa: escarlate e dourado">
+            <span class="color-swatch" style="--c: #8B0000" title="Escarlate"></span>
+            <span class="color-swatch" style="--c: #D4AF37" title="Dourado"></span>
+          </div>
+        </div>
+        <div class="casa-card__glow" aria-hidden="true"></div>
+      </article>
+
+      <!-- Sonserina -->
+      <article class="casa-card casa-card--slytherin reveal-right" id="slytherin" aria-label="Casa Sonserina">
+        <div class="casa-card__bg" aria-hidden="true"></div>
+        <div class="casa-card__emblem" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M50 10 C50 10 20 25 20 50 C20 70 35 85 50 90 C65 85 80 70 80 50 C80 25 50 10 50 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <text x="50" y="58" text-anchor="middle" font-size="32" fill="currentColor">🐍</text>
+          </svg>
+        </div>
+        <div class="casa-card__content">
+          <div class="casa-card__header">
+            <span class="casa-card__element">Água · Serpente</span>
+            <h3 class="casa-card__name">Sonserina</h3>
+            <p class="casa-card__founder">Fundada por Salazar Slytherin</p>
+          </div>
+          <div class="casa-card__traits">
+            <span class="trait">Ambição</span>
+            <span class="trait">Astúcia</span>
+            <span class="trait">Sagacidade</span>
+            <span class="trait">Determinação</span>
+          </div>
+          <p class="casa-card__desc">
+            Sonserina forja líderes. Seus membros alcançam a grandeza através da engenhosidade e da visão de longo prazo. A serpente prateada desliza entre sombras rumo ao poder.
+          </p>
+          <div class="casa-card__details">
+            <div class="casa-card__detail">
+              <span class="detail-label">Cores</span>
+              <span class="detail-value">Verde & Prata</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Fantasma</span>
+              <span class="detail-value">O Barão Sangrento</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Ícones</span>
+              <span class="detail-value">Draco Malfoy · Severo Snape · Merlin</span>
+            </div>
+          </div>
+          <div class="casa-card__colors" aria-label="Cores da casa: verde e prata">
+            <span class="color-swatch" style="--c: #1a4a2e" title="Verde"></span>
+            <span class="color-swatch" style="--c: #C0C0C0" title="Prata"></span>
+          </div>
+        </div>
+        <div class="casa-card__glow" aria-hidden="true"></div>
+      </article>
+
+      <!-- Lufa-Lufa -->
+      <article class="casa-card casa-card--hufflepuff reveal-left" id="hufflepuff" aria-label="Casa Lufa-Lufa">
+        <div class="casa-card__bg" aria-hidden="true"></div>
+        <div class="casa-card__emblem" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M50 10 C50 10 20 25 20 50 C20 70 35 85 50 90 C65 85 80 70 80 50 C80 25 50 10 50 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <text x="50" y="58" text-anchor="middle" font-size="32" fill="currentColor">🦡</text>
+          </svg>
+        </div>
+        <div class="casa-card__content">
+          <div class="casa-card__header">
+            <span class="casa-card__element">Terra · Texugo</span>
+            <h3 class="casa-card__name">Lufa-Lufa</h3>
+            <p class="casa-card__founder">Fundada por Helga Hufflepuff</p>
+          </div>
+          <div class="casa-card__traits">
+            <span class="trait">Lealdade</span>
+            <span class="trait">Paciência</span>
+            <span class="trait">Trabalho Duro</span>
+            <span class="trait">Justiça</span>
+          </div>
+          <p class="casa-card__desc">
+            Lufa-Lufa recebe todos com braços abertos. Seus membros constroem laços indestrutíveis e provam que a verdadeira grandeza vem da dedicação e do coração.
+          </p>
+          <div class="casa-card__details">
+            <div class="casa-card__detail">
+              <span class="detail-label">Cores</span>
+              <span class="detail-value">Amarelo & Preto</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Fantasma</span>
+              <span class="detail-value">O Frei Gordo</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Ícones</span>
+              <span class="detail-value">Nymphadora Tonks · Cedrico Diggory · Newt Scamander</span>
+            </div>
+          </div>
+          <div class="casa-card__colors" aria-label="Cores da casa: amarelo e preto">
+            <span class="color-swatch" style="--c: #F0C040" title="Amarelo"></span>
+            <span class="color-swatch" style="--c: #1a1a1a" title="Preto"></span>
+          </div>
+        </div>
+        <div class="casa-card__glow" aria-hidden="true"></div>
+      </article>
+
+      <!-- Corvinal -->
+      <article class="casa-card casa-card--ravenclaw reveal-right" id="ravenclaw" aria-label="Casa Corvinal">
+        <div class="casa-card__bg" aria-hidden="true"></div>
+        <div class="casa-card__emblem" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M50 10 C50 10 20 25 20 50 C20 70 35 85 50 90 C65 85 80 70 80 50 C80 25 50 10 50 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <text x="50" y="58" text-anchor="middle" font-size="32" fill="currentColor">🦅</text>
+          </svg>
+        </div>
+        <div class="casa-card__content">
+          <div class="casa-card__header">
+            <span class="casa-card__element">Ar · Águia</span>
+            <h3 class="casa-card__name">Corvinal</h3>
+            <p class="casa-card__founder">Fundada por Rowena Ravenclaw</p>
+          </div>
+          <div class="casa-card__traits">
+            <span class="trait">Sabedoria</span>
+            <span class="trait">Criatividade</span>
+            <span class="trait">Inteligência</span>
+            <span class="trait">Perspicácia</span>
+          </div>
+          <p class="casa-card__desc">
+            Corvinal cultiva a mente. Seus membros buscam o conhecimento acima de tudo, vendo o mundo como um enigma a ser resolvido. A águia azul paira sobre os demais.
+          </p>
+          <div class="casa-card__details">
+            <div class="casa-card__detail">
+              <span class="detail-label">Cores</span>
+              <span class="detail-value">Azul & Bronze</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Fantasma</span>
+              <span class="detail-value">A Dama Cinzenta</span>
+            </div>
+            <div class="casa-card__detail">
+              <span class="detail-label">Ícones</span>
+              <span class="detail-value">Luna Lovegood · Cho Chang · Gilderoy Lockhart</span>
+            </div>
+          </div>
+          <div class="casa-card__colors" aria-label="Cores da casa: azul e bronze">
+            <span class="color-swatch" style="--c: #003366" title="Azul"></span>
+            <span class="color-swatch" style="--c: #8B4513" title="Bronze"></span>
+          </div>
+        </div>
+        <div class="casa-card__glow" aria-hidden="true"></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== SORTING EXPERIENCE ========== -->
+  <section class="sorting" id="sorting" aria-label="Descobrir sua casa">
+    <div class="sorting__bg" aria-hidden="true"></div>
+    <div class="sorting__inner">
+      <div class="sorting__content reveal-fade">
+        <span class="section-tag">O Chapéu Seletor</span>
+        <h2 class="sorting__title">Qual é o seu destino?</h2>
+        <p class="sorting__desc">
+          "Hmm... difícil. Muito difícil. Vejo que há coragem, sim — e uma mente considerável. Você tem sede de se provar..."
+        </p>
+        <div class="sorting__quiz" id="sorting-quiz">
+          <p class="sorting__question" id="quiz-question">O que você mais valoriza em um verdadeiro bruxo?</p>
+          <div class="sorting__options" id="quiz-options" role="group" aria-label="Opções de resposta">
+            <button class="sorting__opt" data-house="gryffindor" id="opt-courage">Coragem para enfrentar qualquer perigo</button>
+            <button class="sorting__opt" data-house="slytherin" id="opt-ambition">Ambição para alcançar a grandeza</button>
+            <button class="sorting__opt" data-house="hufflepuff" id="opt-loyalty">Lealdade inabalável aos amigos</button>
+            <button class="sorting__opt" data-house="ravenclaw" id="opt-wisdom">Sabedoria para compreender o mundo</button>
+          </div>
+          <div class="sorting__result" id="sorting-result" aria-live="polite" hidden>
+            <div class="sorting__result-inner">
+              <div class="sorting__result-crest" id="result-crest" aria-hidden="true"></div>
+              <h3 class="sorting__result-title" id="result-title"></h3>
+              <p class="sorting__result-desc" id="result-desc"></p>
+              <button class="btn btn--ghost sorting__retry" id="quiz-retry">Tentar novamente</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sorting__hat-visual reveal-fade" aria-hidden="true">
+        <div class="hat-container">
+          <div class="hat-glow"></div>
+          <div class="hat" id="sorting-hat">
+            <div class="hat__top"></div>
+            <div class="hat__brim"></div>
+            <div class="hat__face">
+              <div class="hat__eyes">
+                <span class="hat__eye"></span>
+                <span class="hat__eye"></span>
+              </div>
+              <div class="hat__mouth"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEITIÇOS ========== -->
+  <section class="feiticos" id="feiticos" aria-label="Grimório de feitiços">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Grimório Arcano</span>
+      <h2 class="section-title">Domínio dos Feitiços</h2>
+      <p class="section-desc">As palavras têm poder. Conheça as principais magias catalogadas nas câmaras secretas de Hogwarts.</p>
+    </div>
+
+    <div class="feiticos__filter" role="group" aria-label="Filtrar por categoria">
+      <button class="filter-btn filter-btn--active" data-filter="all" id="filter-all">Todos</button>
+      <button class="filter-btn" data-filter="ataque" id="filter-ataque">Ataque</button>
+      <button class="filter-btn" data-filter="defesa" id="filter-defesa">Defesa</button>
+      <button class="filter-btn" data-filter="encantamento" id="filter-encantamento">Encantamentos</button>
+      <button class="filter-btn" data-filter="transfiguracao" id="filter-transfiguracao">Transfiguração</button>
+    </div>
+
+    <div class="feiticos__grid" id="spells-grid" aria-label="Lista de feitiços">
+
+      <article class="spell-card reveal-up" data-category="ataque" style="--delay: 0s">
+        <div class="spell-card__rune" aria-hidden="true">⚡</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Expelliarmus</h3>
+          <span class="spell-card__type">Encantamento de Desarmamento</span>
+          <p class="spell-card__desc">O feitiço de assinatura de Harry Potter. Desarma o oponente, fazendo-o lançar sua varinha ou qualquer objeto que esteja segurando.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--red">Feitiço</span>
+            <span class="spell-card__difficulty">Intermediário</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="defesa" style="--delay: 0.1s">
+        <div class="spell-card__rune" aria-hidden="true">🛡</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Patronus</h3>
+          <span class="spell-card__type">Feitiço Protetor</span>
+          <p class="spell-card__desc">Conjura um guardião de prata que repele Dementadores. Cada bruxo manifesta um Patrono único que reflete sua alma mais profunda.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--silver">Encantamento</span>
+            <span class="spell-card__difficulty">Avançado</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="encantamento" style="--delay: 0.2s">
+        <div class="spell-card__rune" aria-hidden="true">✨</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Lumos</h3>
+          <span class="spell-card__type">Encantamento de Luz</span>
+          <p class="spell-card__desc">Ilumina a ponta da varinha com uma luz clara e brilhante. Feitiço básico ensinado no primeiro ano, mas de utilidade inestimável nas trevas.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--gold">Encantamento</span>
+            <span class="spell-card__difficulty">Iniciante</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="ataque" style="--delay: 0.3s">
+        <div class="spell-card__rune" aria-hidden="true">💀</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Avada Kedavra</h3>
+          <span class="spell-card__type">Maldição Imperdoável</span>
+          <p class="spell-card__desc">A mais temida das três Maldições Imperdoáveis. Produz um clarão de luz verde e causa a morte instantânea. Punida com prisão perpétua em Azkaban.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--dark-green">Maldição</span>
+            <span class="spell-card__difficulty">Proibido</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="transfiguracao" style="--delay: 0.4s">
+        <div class="spell-card__rune" aria-hidden="true">🔮</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Transfiguratio</h3>
+          <span class="spell-card__type">Transfiguração</span>
+          <p class="spell-card__desc">A arte de transformar um objeto em outro. Considerada a mais complexa das artes mágicas, requer precisão absoluta de mente e varinha.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--purple">Transfiguração</span>
+            <span class="spell-card__difficulty">Avançado</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="defesa" style="--delay: 0.5s">
+        <div class="spell-card__rune" aria-hidden="true">🌀</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Protego</h3>
+          <span class="spell-card__type">Escudo Mágico</span>
+          <p class="spell-card__desc">Cria um escudo invisível que reflete feitiços de volta ao atacante. Peça central do ensino de Defesa Contra as Artes das Trevas.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--blue">Escudo</span>
+            <span class="spell-card__difficulty">Intermediário</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="encantamento" style="--delay: 0.6s">
+        <div class="spell-card__rune" aria-hidden="true">🌊</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Wingardium Leviosa</h3>
+          <span class="spell-card__type">Feitiço de Levitação</span>
+          <p class="spell-card__desc">Faz objetos flutuarem no ar. O primeiro feitiço ensinado no ano inicial. "É Leviôsa, não Leviósa" — Hermione Granger.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--gold">Encantamento</span>
+            <span class="spell-card__difficulty">Iniciante</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="spell-card reveal-up" data-category="ataque" style="--delay: 0.7s">
+        <div class="spell-card__rune" aria-hidden="true">🔴</div>
+        <div class="spell-card__content">
+          <h3 class="spell-card__name">Crucio</h3>
+          <span class="spell-card__type">Maldição Imperdoável</span>
+          <p class="spell-card__desc">Segunda das Maldições Imperdoáveis. Causa dor excruciante à vítima. Requer ódio genuíno para ser lançado com eficácia máxima.</p>
+          <div class="spell-card__meta">
+            <span class="spell-card__color color--dark-red">Maldição</span>
+            <span class="spell-card__difficulty">Proibido</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== CRIATURAS ========== -->
+  <section class="criaturas" id="criaturas" aria-label="Criaturas mágicas">
+    <div class="criaturas__header reveal-up">
+      <span class="section-tag">Bestiário de Hogwarts</span>
+      <h2 class="section-title">Criaturas do Mundo Bruxo</h2>
+    </div>
+    <div class="criaturas__scroll-container">
+      <div class="criaturas__track" id="creatures-track" aria-label="Lista de criaturas mágicas">
+
+        <article class="creature-card" id="creature-dragon" aria-label="Dragão">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">🐉</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #ff4500" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Dragão</h3>
+            <span class="creature-rating" aria-label="Classificação: XXXXX - extremamente perigoso">XXXXX</span>
+            <p>A mais poderosa e temida das criaturas mágicas. Resistentes a quase toda magia, cuspidores de fogo com escamas impenetráveis.</p>
+          </div>
+        </article>
+
+        <article class="creature-card" id="creature-hippogriff" aria-label="Hipogrifo">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">🦅</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #8B6914" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Hipogrifo</h3>
+            <span class="creature-rating" aria-label="Classificação: XXX - competente">XXX</span>
+            <p>Meio cavalo, meio águia. Criaturas orgulhosas que exigem respeito total. Curvem-se antes de se aproximar — e esperem a resposta.</p>
+          </div>
+        </article>
+
+        <article class="creature-card" id="creature-thestral" aria-label="Thestral">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">🌑</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #4a0080" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Thestral</h3>
+            <span class="creature-rating" aria-label="Classificação: XXXX - perigoso">XXXX</span>
+            <p>Cavalos alados esqueléticos, visíveis somente por quem já presenciou a morte. Guiam os alunos à Hogsmeade em carruagens invisíveis.</p>
+          </div>
+        </article>
+
+        <article class="creature-card" id="creature-phoenix" aria-label="Fênix">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">🔥</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #ff8c00" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Fênix</h3>
+            <span class="creature-rating" aria-label="Classificação: XXXX - perigoso">XXXX</span>
+            <p>Ave de longa vida que renasce das próprias cinzas. Suas lágrimas possuem poderes curativos extraordinários e seu canto fortalece a coragem.</p>
+          </div>
+        </article>
+
+        <article class="creature-card" id="creature-basilisk" aria-label="Basilisco">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">🐍</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #006600" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Basilisco</h3>
+            <span class="creature-rating" aria-label="Classificação: XXXXX - extremamente perigoso">XXXXX</span>
+            <p>O Rei das Serpentes. Seu olhar mata instantaneamente. Habita a Câmara Secreta há milênios, obedecendo apenas ao Herdeiro de Slytherin.</p>
+          </div>
+        </article>
+
+        <article class="creature-card" id="creature-dementor" aria-label="Dementador">
+          <div class="creature-card__visual">
+            <div class="creature-card__icon" aria-hidden="true">👤</div>
+            <div class="creature-card__bg-glow" style="--glow-color: #1a1a2e" aria-hidden="true"></div>
+          </div>
+          <div class="creature-card__info">
+            <h3>Dementador</h3>
+            <span class="creature-rating" aria-label="Classificação: XXXXX - extremamente perigoso">XXXXX</span>
+            <p>Guardiões de Azkaban. Alimentam-se da felicidade e das memórias boas das vítimas, deixando apenas desespero e terror. Somente o Patrono os repele.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOCAIS ========== -->
+  <section class="locais" id="mapa" aria-label="Locais do mundo bruxo">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Locais Sagrados</span>
+      <h2 class="section-title">O Mapa do Maroto</h2>
+      <p class="section-desc">Juro solenemente que minhas intenções não são boas. Explore os lugares mais icônicos do mundo bruxo.</p>
+    </div>
+
+    <div class="locais__bento">
+
+      <article class="local-card local-card--featured reveal-up" id="local-hogwarts" style="--delay: 0s" aria-label="Castelo de Hogwarts">
+        <div class="local-card__media">
+          <div class="local-card__icon" aria-hidden="true">🏰</div>
+          <div class="local-card__gradient" aria-hidden="true"></div>
+        </div>
+        <div class="local-card__content">
+          <span class="local-card__tag">Escola de Magia</span>
+          <h3 class="local-card__title">Castelo de Hogwarts</h3>
+          <p class="local-card__desc">A escola de magia e bruxaria mais famosa do mundo. Fundada por quatro dos maiores bruxos de sua época, o castelo respira magia em cada pedra.</p>
+        </div>
+      </article>
+
+      <article class="local-card reveal-up" id="local-diagonally" style="--delay: 0.1s" aria-label="Beco Diagonal">
+        <div class="local-card__media">
+          <div class="local-card__icon" aria-hidden="true">🏪</div>
+          <div class="local-card__gradient" aria-hidden="true"></div>
+        </div>
+        <div class="local-card__content">
+          <span class="local-card__tag">Centro Comercial</span>
+          <h3 class="local-card__title">Beco Diagonal</h3>
+          <p class="local-card__desc">O coração comercial do mundo bruxo em Londres. Varinhas, caldeirões, livros e suprimentos para cada aspirante a bruxo.</p>
+        </div>
+      </article>
+
+      <article class="local-card reveal-up" id="local-azkaban" style="--delay: 0.2s" aria-label="Azkaban">
+        <div class="local-card__media">
+          <div class="local-card__icon" aria-hidden="true">⛓</div>
+          <div class="local-card__gradient" aria-hidden="true"></div>
+        </div>
+        <div class="local-card__content">
+          <span class="local-card__tag">Prisão Mágica</span>
+          <h3 class="local-card__title">Azkaban</h3>
+          <p class="local-card__desc">A fortaleza-prisão no Mar do Norte. Guardada por Dementadores, nenhum prisioneiro jamais escapou — exceto um.</p>
+        </div>
+      </article>
+
+      <article class="local-card reveal-up" id="local-ministry" style="--delay: 0.3s" aria-label="Ministério da Magia">
+        <div class="local-card__media">
+          <div class="local-card__icon" aria-hidden="true">⚖</div>
+          <div class="local-card__gradient" aria-hidden="true"></div>
+        </div>
+        <div class="local-card__content">
+          <span class="local-card__tag">Governo Bruxo</span>
+          <h3 class="local-card__title">Ministério da Magia</h3>
+          <p class="local-card__desc">Localizado sob Londres, governa a comunidade bruxa britânica. Seus corredores de mármore escondem intrigas políticas e segredos perigosos.</p>
+        </div>
+      </article>
+
+      <article class="local-card reveal-up" id="local-hogsmeade" style="--delay: 0.4s" aria-label="Hogsmeade">
+        <div class="local-card__media">
+          <div class="local-card__icon" aria-hidden="true">🏘</div>
+          <div class="local-card__gradient" aria-hidden="true"></div>
+        </div>
+        <div class="local-card__content">
+          <span class="local-card__tag">Vila Bruxa</span>
+          <h3 class="local-card__title">Hogsmeade</h3>
+          <p class="local-card__desc">A única vila puramente bruxa da Grã-Bretanha. Lar do Three Broomsticks, Honeydukes e da loja Zonko. Um passeio de terceiro ano obrigatório.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== PERSONAGENS ========== -->
+  <section class="personagens" id="personagens" aria-label="Personagens icônicos">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Lendas do Mundo Bruxo</span>
+      <h2 class="section-title">Personagens Icônicos</h2>
+    </div>
+    <div class="personagens__grid">
+
+      <article class="personagem-card reveal-up" id="char-harry" style="--delay: 0s; --house-color: #8B0000" aria-label="Harry Potter">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">HP</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Harry Potter</h3>
+          <span class="personagem-card__title">O Menino que Sobreviveu</span>
+          <p class="personagem-card__desc">Grifinória. O único a sobreviver à Maldição da Morte, escolhido pela profecia para enfrentar Voldemort. Auror e herói da batalha de Hogwarts.</p>
+          <div class="personagem-card__house" style="--h: #8B0000">⚡ Grifinória</div>
+        </div>
+      </article>
+
+      <article class="personagem-card reveal-up" id="char-hermione" style="--delay: 0.1s; --house-color: #8B0000" aria-label="Hermione Granger">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">HG</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Hermione Granger</h3>
+          <span class="personagem-card__title">A Bruxa Mais Brilhante de sua Geração</span>
+          <p class="personagem-card__desc">Grifinória. Filha de trouxas que se tornou a melhor aluna de sua época. Lutou pelos direitos das criaturas e tornou-se Ministra da Magia.</p>
+          <div class="personagem-card__house" style="--h: #8B0000">⚡ Grifinória</div>
+        </div>
+      </article>
+
+      <article class="personagem-card reveal-up" id="char-dumbledore" style="--delay: 0.2s; --house-color: #8B0000" aria-label="Albus Dumbledore">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">AD</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Albus Dumbledore</h3>
+          <span class="personagem-card__title">O Maior Bruxo de Todos os Tempos</span>
+          <p class="personagem-card__desc">Diretor de Hogwarts e o único bruxo que Voldemort jamais temeu. Detentor da Varinha das Varinhas, possuidor das três Relíquias da Morte.</p>
+          <div class="personagem-card__house" style="--h: #8B0000">⚡ Grifinória</div>
+        </div>
+      </article>
+
+      <article class="personagem-card reveal-up" id="char-snape" style="--delay: 0.3s; --house-color: #1a4a2e" aria-label="Severo Snape">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">SS</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Severo Snape</h3>
+          <span class="personagem-card__title">O Príncipe Mestiço</span>
+          <p class="personagem-card__desc">Sonserina. Espião duplo que sacrificou tudo pelo amor de Lily Potter. Professor de Poções e Defesa, cuja lealdade real só foi revelada no final.</p>
+          <div class="personagem-card__house" style="--h: #1a4a2e">🐍 Sonserina</div>
+        </div>
+      </article>
+
+      <article class="personagem-card reveal-up" id="char-luna" style="--delay: 0.4s; --house-color: #003366" aria-label="Luna Lovegood">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">LL</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Luna Lovegood</h3>
+          <span class="personagem-card__title">A Lunática Leal</span>
+          <p class="personagem-card__desc">Corvinal. Excêntrica e sábia, Luna via o mundo de forma diferente de todos. Sua lealdade à DA e sua coragem na batalha final provaram seu valor.</p>
+          <div class="personagem-card__house" style="--h: #003366">🦅 Corvinal</div>
+        </div>
+      </article>
+
+      <article class="personagem-card reveal-up" id="char-voldemort" style="--delay: 0.5s; --house-color: #1a4a2e" aria-label="Lord Voldemort">
+        <div class="personagem-card__portrait">
+          <div class="personagem-card__portrait-inner">LV</div>
+          <div class="personagem-card__house-ring" aria-hidden="true"></div>
+        </div>
+        <div class="personagem-card__info">
+          <h3 class="personagem-card__name">Lord Voldemort</h3>
+          <span class="personagem-card__title">Ele-Que-Não-Deve-Ser-Nomeado</span>
+          <p class="personagem-card__desc">Sonserina. O bruxo das trevas mais poderoso de sua era. Criou Horcruxes para alcançar a imortalidade, dividindo sua alma em sete fragmentos.</p>
+          <div class="personagem-card__house" style="--h: #1a4a2e">🐍 Sonserina</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== JORNADA CTA ========== -->
+  <section class="jornada" id="jornada" aria-label="Iniciar jornada">
+    <div class="jornada__particles" aria-hidden="true"></div>
+    <div class="jornada__inner reveal-fade">
+      <span class="section-tag">Seu Destino Aguarda</span>
+      <h2 class="jornada__title">
+        A magia não escolhe.<br/>
+        <em>Você escolhe.</em>
+      </h2>
+      <p class="jornada__desc">Cada geração de bruxos deixa sua marca nas paredes de Hogwarts. Qual será o seu legado?</p>
+      <div class="jornada__actions">
+        <a href="#casas" class="btn btn--primary btn--large" id="cta-journey">
+          <span>Começar minha Jornada</span>
+          <span class="btn__glow" aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="jornada__runes" aria-hidden="true">
+        <span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo footer__logo" aria-label="Hogwarts Legados - Topo">
+          <span class="nav__logo-crest" aria-hidden="true">⚡</span>
+          <span class="nav__logo-text">Hogwarts<em>Legados</em></span>
+        </a>
+        <p class="footer__tagline">
+          "A felicidade pode ser encontrada mesmo nas horas mais sombrias, se alguém se lembrar de acender a luz."
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Links de rodapé">
+        <div class="footer__col">
+          <h4>Explorar</h4>
+          <a href="#casas">As Quatro Casas</a>
+          <a href="#feiticos">Grimório de Feitiços</a>
+          <a href="#criaturas">Bestiário</a>
+          <a href="#mapa">Mapa do Maroto</a>
+        </div>
+        <div class="footer__col">
+          <h4>Personagens</h4>
+          <a href="#personagens">Harry Potter</a>
+          <a href="#personagens">Hermione Granger</a>
+          <a href="#personagens">Albus Dumbledore</a>
+          <a href="#personagens">Severo Snape</a>
+        </div>
+        <div class="footer__col">
+          <h4>Casas</h4>
+          <a href="#gryffindor">Grifinória</a>
+          <a href="#slytherin">Sonserina</a>
+          <a href="#hufflepuff">Lufa-Lufa</a>
+          <a href="#ravenclaw">Corvinal</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 Hogwarts Legados. Inspirado no universo de J.K. Rowling. Projeto fan-made sem fins lucrativos.</p>
+      <p>Conteúdo baseado em The Definitive Wizarding World Compendium.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
