@@ -1,6 +1,6 @@
-# Hogwarts Legados — O Mundo Mágico Desperta ⚡
+# Hogwarts Legados
 
-Uma experiência web premium, imersiva e interativa inspirada no universo de Harry Potter e Hogwarts. O projeto apresenta as quatro casas de Hogwarts, um sistema interativo de filtragem de feitiços, curiosidades sobre criaturas mágicas e personagens marcantes, além de um Quiz interativo do Chapéu Seletor para descobrir a qual casa você pertence.
+Uma experiência web premium, imersiva e interativa inspirada no universo de Harry Potter e Hogwarts. O projeto apresenta as quatro casas de Hogwarts, um sistema interativo de filtragem de feitiços, curiosidades sobre criaturas mágicas e personagens marcantes, além de um pequeno quiz interativo do Chapéu Seletor para descobrir a qual casa você pertence.
 
 ---
 
