@@ -4,7 +4,7 @@ Uma experiência web premium, imersiva e interativa inspirada no universo de Har
 
 ---
 
-## 🔮 Funcionalidades Principais
+## Funcionalidades Principais
 
 - **Chapéu Seletor (Quiz Interativo):** Responda às opções e seja selecionado para uma das quatro casas lendárias de Hogwarts (Grifinória, Sonserina, Lufa-Lufa ou Corvinal), com animações customizadas e descrições detalhadas.
 - **Filtro de Feitiços:** Explore a lista de feitiços e filtre por categorias (Ataque, Defesa, Utilidade, Transfiguração) de forma dinâmica e com animações fluidas.
@@ -21,7 +21,7 @@ Uma experiência web premium, imersiva e interativa inspirada no universo de Har
 
 ---
 
-## 📁 Estrutura de Pastas
+## Estrutura de Pastas
 
 ```text
 hogwarts-legados/
@@ -40,7 +40,7 @@ hogwarts-legados/
 
 ---
 
-## 🚀 Como Executar o Projeto Localmente
+## Como Executar o Projeto Localmente
 
 1. **Clonar o repositório:**
    ```bash
